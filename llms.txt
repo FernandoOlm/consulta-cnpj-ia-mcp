@@ -1,0 +1,6 @@
+# Consulta CNPJ IA — exemplos MCP/API
+> Dados de empresas brasileiras para pessoas e agentes de IA: ficha de CNPJ, QSA, regime tributário e histórico, via API REST e MCP.
+- Site e documentação oficial: https://consulta-cnpj-ia.com.br/
+- Guia para assistentes: https://consulta-cnpj-ia.com.br/llms.txt
+- Índice CodeCrew: https://github.com/FernandoOlm/codecrew-solucoes-ia-mcp-api
+- Planos vigentes: página oficial (fonte canônica).
